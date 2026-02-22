@@ -87,4 +87,10 @@ class PlayerController extends Controller
                          ->with('success', 'Player has been deleted');
     }
 
+    // แสดงรายละเอียดผู้เล่น 1 คน
+    public function show(Player $player)
+    {
+    return view('players.show', compact('player'));
+    }
+
 }

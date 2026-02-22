@@ -168,8 +168,15 @@
                                             </span>
                                         </td>
 
+
                                         <td class="px-4 py-3">
                                             <div class="flex items-center justify-center gap-2">
+
+                                                <a href="{{ route('players.show', $item->id) }}"
+                                                    class="inline-flex items-center justify-center rounded-full bg-white/5 px-4 py-2 text-xs font-extrabold text-white ring-1 ring-white/15 hover:bg-white/10 transition">
+                                                     ดู
+                                                </a>
+
                                                 <a href="{{ route('players.edit', $item->id) }}"
                                                    class="inline-flex items-center justify-center rounded-full bg-white/5 px-4 py-2 text-xs font-extrabold text-white ring-1 ring-white/15 hover:bg-white/10 transition">
                                                     แก้ไข
